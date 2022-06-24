@@ -7,3 +7,5 @@ Here is my documentation
 | Tech Writer | Product Content Specialist | Content Writer | Freelancer | Intern Content Writer
 
 ![One of my Fav quotes](https://github.com/KrupaDave21/user-assistance-kd/blob/main/download.png)
+
+[krupapdave93@gmail.com](mailtokrupapdave93@gmail.com)
