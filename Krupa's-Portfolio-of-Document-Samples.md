@@ -5,3 +5,5 @@ Here is my documentation
 | Column1 | Column2 | Column3 | Column4 | Column5 |
 --- | --- | --- | --- | ---
 | Tech Writer | Product Content Specialist | Content Writer | Freelancer | Intern Content Writer
+
+![One of my Fav quotes](https://github.com/KrupaDave21/user-assistance-kd/blob/main/download.png)
