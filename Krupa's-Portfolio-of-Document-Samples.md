@@ -8,4 +8,4 @@ Here is my documentation
 
 ![One of my Fav quotes](https://github.com/KrupaDave21/user-assistance-kd/blob/main/download.png)
 
-[krupapdave93@gmail.com](mailtokrupapdave93@gmail.com)
+[krupapdave93@gmail.com](mailto:krupapdave93@gmail.com)
